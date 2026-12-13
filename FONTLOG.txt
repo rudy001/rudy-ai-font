@@ -1,0 +1,28 @@
+Rudy_Ai
+Version 0.100 (v0.1 preview)  /  2026-12-13
+Personal type project for 郭鑫 / Rudy Guo, developed with AI assistance.
+Portfolio: https://www.rudy001.com/
+
+Upstream
+Noto Sans SC 2.004, 1000 units per em.
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+SIL Open Font License 1.1. See OFL.txt in this directory.
+Noto CJK project   https://github.com/notofonts/noto-cjk
+License text       https://github.com/google/fonts/blob/main/ofl/notosanssc/OFL.txt
+
+Changes
+- Derived static masters at wght 425 and 685, mapped to CSS 400 and 700.
+- Replaced the basic Latin alphabet, digits, underscore, period, colon and exclamation mark.
+- Introduced a small north-east radius and south-west bevel on eligible exterior
+  straight segments of Han outlines. The original stroke structure is retained.
+- Refined pair spacing, replaced discretionary ligatures, disabled upstream
+  default f ligatures, updated names and metrics, retained vertical alternates.
+- Added glyphs at U+E001 to U+E004 and an optional OpenType dlig lookup.
+- Exported static desktop TrueType and web WOFF2 files.
+- No proprietary brand fonts or logo outlines were embedded.
+
+Upstream credits from the Noto Sans SC metadata
+Ryoko Nishizuka (kana, bopomofo and ideographs), Paul D. Hunt (Latin, Greek
+and Cyrillic), Sandoll Communications, Soo-young Jang and Joo-yeon Kang
+(hangul elements and syllables), Ken Lunde (project architecture), Masataka
+Hattori (production and ideograph elements).
